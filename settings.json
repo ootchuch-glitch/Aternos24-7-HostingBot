@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "survivalworld-dRNF.aternos.me",
-    "port": 44019,
+    "ip": "mylastlife.aternos.me:19931",
+    "port": 19931,
     "version": "",
     "try-creative": false
   },
